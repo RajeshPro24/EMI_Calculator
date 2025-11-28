@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="lInterestPayble" type="id" />
+    <item name="lLoanAmount" type="id" />
+    <item name="lTotalPayment" type="id" />
+    <item name="lTenure" type="id" />
+</resources>

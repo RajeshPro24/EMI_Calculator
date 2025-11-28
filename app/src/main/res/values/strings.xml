@@ -1,0 +1,4 @@
+<resources>
+    <string name="rupee_symbol">₹</string>
+    <string name="app_name">Calculator</string>
+</resources>
